@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## V0.1.0 — 10/12/2026
+
+- Protótipo de detecção por webcam, foto e vídeo com OpenCV e YOLO26n.
+- Auditoria e cópia de datasets sem duplicatas exatas, treinamento e avaliação.
+- Guia de execução e métricas do teste separado com 211 imagens.
+
 ## V0.0.2 — 10/10/2026
 
 - Fichamento complementado após consulta ao artigo original.

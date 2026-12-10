@@ -5,8 +5,8 @@
 
 **PIBIC-Jr · LabSisData · IFCE Campus Maranguape**
 
-![Status](https://img.shields.io/badge/status-planejamento%20e%20estudo-2563eb)
-![Versão](https://img.shields.io/badge/versão-0.0.1-16a34a)
+![Status](https://img.shields.io/badge/status-prototipo%20experimental-2563eb)
+![Versão](https://img.shields.io/badge/versão-0.1.0-16a34a)
 ![Pesquisa](https://img.shields.io/badge/pesquisa-PIBIC--Jr-7c3aed)
 
 </div>
@@ -16,7 +16,12 @@
 ## O projeto
 Pesquisa sobre a viabilidade de detectar equipamentos de proteção individual (EPIs) em imagens usando inteligência artificial e visão computacional. O escopo técnico, as classes de EPI e o contexto de uso precisam ser confirmados com o orientador.
 
-**Situação atual:** organização da pesquisa e formação inicial. Ainda não há detector implementado, base de dados validada ou resultados experimentais.
+**Situação atual:** protótipo v0.1.0 em Python, OpenCV e YOLO26n. Permite auditar datasets no formato YOLO, treinar o modelo e executar a detecção em webcam, foto ou vídeo. O Raspberry Pi ainda não foi testado.
+
+- [Guia do protótipo](docs/prototipo-v0.1.0/GUIA.md)
+- [Resultados do primeiro treino](docs/prototipo-v0.1.0/RESULTADOS.md)
+
+Os pesos treinados e as imagens não são versionados.
 
 ## Problema e objetivo
 A inspeção visual de EPIs pode estar sujeita a falhas e limitações de cobertura. A pesquisa pretende investigar como um modelo pode auxiliar essa observação, avaliando acertos, erros e limitações em condições definidas.
@@ -40,7 +45,7 @@ A detecção visual da presença de um EPI não comprova, por si só, seu uso co
 | `docs/` | Projeto, estudos, planejamento, diário e modelos |
 | `references/` | Catálogo bibliográfico, buscas e fichamentos |
 | `data/` | Orientações para dados e anotações |
-| `src/` | Futuro código do detector |
+| `src/` | Código do protótipo |
 | `configs/` | Futuras configurações reproduzíveis |
 | `experiments/` | Protocolos e registros de experimentos |
 | `models/` | Manifestos dos modelos e pesos externos |
@@ -52,7 +57,7 @@ A detecção visual da presença de um EPI não comprova, por si só, seu uso co
 Cada pasta possui um README explicando sua finalidade e o estágio atual.
 
 ## Desenvolvimento e pesquisa
-Python, OpenCV e modelos da família YOLO são **candidatos a estudar**, não dependências já definidas. A implementação começará após delimitar o problema, revisar a literatura e definir um protocolo de dados e avaliação.
+O protótipo utiliza Python, OpenCV e YOLO26n. As etapas de avaliação e as limitações estão no guia e nos resultados acima.
 
 ## Integridade e reprodução
 Citar fontes e licenças; proteger imagens de pessoas; registrar versões, separação dos dados e métricas; documentar resultados negativos. Ver [ética](docs/etica.md) e [contribuição](CONTRIBUTING.md).

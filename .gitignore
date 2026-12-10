@@ -24,3 +24,5 @@ runs/
 .vscode/
 .idea/
 .DS_Store
+models/treino-epis*/
+models/avaliacao-*/
